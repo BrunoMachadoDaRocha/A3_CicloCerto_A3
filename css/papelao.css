@@ -1,0 +1,153 @@
+/* REMOVE QUALQUER ROLAGEM LATERAL */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* Container geral centralizado */
+#produto-precos-container {
+  border-top: 2px solid #ccc;
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 40px 10px;  /* reduzido para evitar overflow */
+}
+
+/* Card grande */
+#card-produto-central {
+  width: 100%;
+  max-width: 1100px;
+  background: #ffffff;
+  padding: 30px 20px; /* menos padding para evitar estourar */
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+/* Título */
+#card-produto-central h2 {
+  font-size: 28px;
+  color: #2e7d32;
+  margin-bottom: 10px;
+  word-wrap: break-word;
+}
+
+/* Descrição */
+#card-produto-central p {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 26px;
+}
+
+/* Lista de preços */
+#lista-precos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+/* Card linha */
+.card-preco-linha {
+  width: 100%;
+  background: #f8fdf8;
+  border: 1px solid #d0e8d0;
+  border-radius: 14px;
+  padding: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card-preco-linha:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+/* Logo */
+.logo-empresa {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* Info empresa */
+/* Info empresa */
+.info-empresa {
+  flex: 1;
+  min-width: 0;
+  text-align: center; /* CENTRALIZA TUDO */
+}
+
+.info-empresa h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #1b5e20;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.info-empresa .material {
+  margin: 4px 0 0;
+  color: #555;
+  font-size: 14px;
+}
+
+
+/* Valor */
+.valor {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2e7d32;
+  min-width: 100px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Botão */
+.btn-comprar {
+  background: #2e7d32;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  flex-shrink: 0; /* não deixa espremer */
+  transition: 0.3s;
+}
+
+.btn-comprar:hover {
+  background: #1b5e20;
+}
+
+/* RESPONSIVO */
+@media (max-width: 700px) {
+  .card-preco-linha {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .valor {
+    text-align: center;
+    margin-top: 6px;
+  }
+
+  .btn-comprar {
+    margin-top: 10px;
+  }
+}
